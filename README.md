@@ -16,6 +16,10 @@ A reusable CI/CD quality gate for agents, harnesses, tools, and multi-agent work
 | Container and AWS deployment | `Dockerfile`, `infra/aws` | Reference example, validated offline; no live installation is claimed |
 | External consumer adapters | Owned by each consuming application (first consumer: the private shared agent service) | Verified by that consumer, not by this repository |
 
+## Engineering agents and skills
+
+This repository is also the one home of the engineering agent cards and the `eng-loop` skill that product repositories link at session start. See [engineering agents home](docs/engineering-agents-home.md).
+
 ## Use it in your application's CI/CD
 
 **Yes: another repository can reference this repository as a GitHub Action, install its Python package, or invoke its CLI from any CI runner.** You provide application cases and a small adapter; you do not migrate your agent runtime.
