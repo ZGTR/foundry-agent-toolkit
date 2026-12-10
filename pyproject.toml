@@ -34,7 +34,9 @@ addopts = "--strict-markers --strict-config"
 [tool.ruff]
 line-length = 100
 target-version = "py311"
-# The land-once hook and promote test are kept byte-identical across repositories.
+# The land-once hook and promote test are kept byte-identical across repositories; so is the cloud
+# release test, which is excluded here because it keeps the shared file's own formatting.
+extend-exclude = ["scripts/test_ci_promote.py"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B", "SIM"]
