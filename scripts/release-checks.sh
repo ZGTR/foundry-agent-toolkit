@@ -24,6 +24,9 @@ for py in 3.11 3.12 3.13; do
 done
 unset UV_PROJECT_ENVIRONMENT
 
+# The cloud release path: scripts/ci-promote.sh and scripts/request_release.sh.
+python3 -B scripts/test_ci_promote.py
+
 # Job infrastructure: the checksum-pinned OpenTofu from scripts/install_tofu.py.
 python3 scripts/install_tofu.py --directory .release-tools
 tofu=$PWD/.release-tools/tofu
